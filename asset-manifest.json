@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/PaisaLensAI/static/css/main.f10caac2.css",
+    "main.js": "/PaisaLensAI/static/js/main.e92468f6.js",
+    "static/js/453.a8f80bb4.chunk.js": "/PaisaLensAI/static/js/453.a8f80bb4.chunk.js",
+    "index.html": "/PaisaLensAI/index.html",
+    "main.f10caac2.css.map": "/PaisaLensAI/static/css/main.f10caac2.css.map",
+    "main.e92468f6.js.map": "/PaisaLensAI/static/js/main.e92468f6.js.map",
+    "453.a8f80bb4.chunk.js.map": "/PaisaLensAI/static/js/453.a8f80bb4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f10caac2.css",
+    "static/js/main.e92468f6.js"
+  ]
+}
